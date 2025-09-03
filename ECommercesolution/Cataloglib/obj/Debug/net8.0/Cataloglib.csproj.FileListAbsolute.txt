@@ -1,0 +1,11 @@
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\bin\Debug\net8.0\Cataloglib.deps.json
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\bin\Debug\net8.0\Cataloglib.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\bin\Debug\net8.0\Cataloglib.pdb
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\Cataloglib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\Cataloglib.AssemblyInfoInputs.cache
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\Cataloglib.AssemblyInfo.cs
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\Cataloglib.csproj.CoreCompileInputs.cache
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\Cataloglib.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\refint\Cataloglib.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\Cataloglib.pdb
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\Cataloglib\obj\Debug\net8.0\ref\Cataloglib.dll

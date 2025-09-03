@@ -1,0 +1,11 @@
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\bin\Debug\net8.0\ECommerceSolution.Services.deps.json
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\bin\Debug\net8.0\ECommerceSolution.Services.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\bin\Debug\net8.0\ECommerceSolution.Services.pdb
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\ECommerceSolution.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\ECommerceSolution.Services.AssemblyInfoInputs.cache
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\ECommerceSolution.Services.AssemblyInfo.cs
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\ECommerceSolution.Services.csproj.CoreCompileInputs.cache
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\ECommerceSolution.Services.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\refint\ECommerceSolution.Services.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\ECommerceSolution.Services.pdb
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.Services\obj\Debug\net8.0\ref\ECommerceSolution.Services.dll

@@ -1,0 +1,11 @@
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\bin\Debug\net8.0\ECommerceSolution.DataAccess.deps.json
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\bin\Debug\net8.0\ECommerceSolution.DataAccess.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\bin\Debug\net8.0\ECommerceSolution.DataAccess.pdb
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\ECommerceSolution.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\ECommerceSolution.DataAccess.AssemblyInfoInputs.cache
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\ECommerceSolution.DataAccess.AssemblyInfo.cs
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\ECommerceSolution.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\ECommerceSolution.DataAccess.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\refint\ECommerceSolution.DataAccess.dll
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\ECommerceSolution.DataAccess.pdb
+C:\Users\sharanbasappa.s\dotnetTraining\ECommercesolution\ECommerceSolution.DataAccess\obj\Debug\net8.0\ref\ECommerceSolution.DataAccess.dll

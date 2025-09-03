@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "f+ER1YZnV9xaRDxdfqImbjqcjJsNSxDT1VH43qy34Z0=",
+  "Source": "OnlineShopping.WebAPI",
+  "BasePath": "_content/OnlineShopping.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
